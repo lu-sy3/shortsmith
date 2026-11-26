@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "title": "为什么你做的AI短剧没人看？",
+  "topic": "AI短剧没人看",
+  "language": "zh-CN",
+  "format": "explainer",
+  "hook": "你花8小时做的AI短剧，观众只看了1.7秒。不是画面不够好，是第一句话就错了。",
+  "cta": "把你现在的开头发在评论区，我帮你改成三秒钩子。",
+  "hashtags": ["#AI短剧", "#短视频运营", "#内容创作", "#完播率"],
+  "scenes": [
+    {
+      "id": "s1",
+      "label": "HOOK",
+      "text": "你花8小时做的AI短剧，观众只看了1.7秒。不是画面不够好，是第一句话就错了。",
+      "caption": "8小时做的AI短剧\n观众只看了1.7秒",
+      "duration": 6.2,
+      "accent": "#FFD166",
+      "emphasis": ["1.7秒", "第一句话"]
+    },
+    {
+      "id": "s2",
+      "label": "PROBLEM",
+      "text": "先别急着换模型。观众划走，不是不感兴趣，是前三秒没给他一个继续看的理由。",
+      "caption": "划走不是因为不感兴趣\n是前三秒没给理由",
+      "duration": 6.2,
+      "accent": "#7CC6FE",
+      "emphasis": ["前三秒"]
+    },
+    {
+      "id": "s3",
+      "label": "INSIGHT",
+      "text": "AI短剧最贵的不是生成，是让观众相信，下一秒会发生什么。",
+      "caption": "最贵的不是生成\n是让观众等下一秒",
+      "duration": 5.6,
+      "accent": "#C9A7FF",
+      "emphasis": ["下一秒"]
+    },
+    {
+      "id": "s4",
+      "label": "METHOD",
+      "text": "把开头改成三件事：一个具体结果，一个反常识，再加一个代价。",
+      "caption": "具体结果 + 反常识 + 代价",
+      "duration": 5.8,
+      "accent": "#7BD389",
+      "emphasis": ["具体结果", "反常识", "代价"]
+    },
+    {
+      "id": "s5",
+      "label": "EXAMPLE",
+      "text": "比如这句：我用AI做了一部短剧，成本38块，播放却卡在500。",
+      "caption": "成本38块\n播放却卡在500",
+      "duration": 5.8,
+      "accent": "#FFB86B",
+      "emphasis": ["38块", "500"]
+    },
+    {
+      "id": "s6",
+      "label": "PROOF",
+      "text": "同样的画面，只换开头，完播率可能差出一截。先测三版，再决定要不要放量。",
+      "caption": "只换开头\n完播率可能差一截",
+      "duration": 6.2,
+      "accent": "#FF8FA3",
+      "emphasis": ["只换开头"]
+    },
+    {
+      "id": "s7",
+      "label": "CTA",
+      "text": "把你现在的开头发在评论区，我帮你改成三秒钩子。",
+      "caption": "开头发评论区\n我帮你改成三秒钩子",
+      "duration": 5.4,
+      "accent": "#FFD166",
+      "emphasis": ["三秒钩子"]
+    }
+  ]
+}

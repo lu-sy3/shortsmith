@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "title": "最后一班地铁",
+  "topic": "最后一班地铁",
+  "language": "zh-CN",
+  "format": "story",
+  "hook": "末班地铁到站，广播却说：请下车的乘客，不要回头。",
+  "cta": "下一集，她会在监控里看到谁？",
+  "hashtags": ["#AI短剧", "#悬疑", "#反转", "#微短剧"],
+  "scenes": [
+    {
+      "id": "s1",
+      "label": "SETUP",
+      "text": "末班地铁到站，广播却说：请下车的乘客，不要回头。",
+      "caption": "末班地铁\n广播：不要回头",
+      "accent": "#7CC6FE",
+      "emphasis": ["不要回头"]
+    },
+    {
+      "id": "s2",
+      "label": "INCITING",
+      "text": "林夏还是回了头。空荡荡的站台上，站着一个和她一模一样的人。",
+      "caption": "她还是回了头\n站台上站着另一个她",
+      "accent": "#C9A7FF",
+      "emphasis": ["另一个她"]
+    },
+    {
+      "id": "s3",
+      "label": "ESCALATION",
+      "text": "那人抬手看了看表，表盘停在十一点四十七分。那是林夏三年前失踪的时间。",
+      "caption": "表盘停在11:47\n她三年前失踪的时间",
+      "accent": "#FF8FA3",
+      "emphasis": ["11:47", "三年前"]
+    },
+    {
+      "id": "s4",
+      "label": "TWIST",
+      "text": "监控室里，保安按下暂停。画面中的林夏，从来没有走出过这节车厢。",
+      "caption": "监控里\n她从未走出车厢",
+      "accent": "#FFD166",
+      "emphasis": ["从来没有"]
+    },
+    {
+      "id": "s5",
+      "label": "CLIMAX",
+      "text": "车门关上。玻璃倒影里，站着的人，变成了正在看监控的保安。",
+      "caption": "车门关上\n倒影里是保安",
+      "accent": "#7BD389",
+      "emphasis": ["保安"]
+    },
+    {
+      "id": "s6",
+      "label": "CLIFFHANGER",
+      "text": "而真正的林夏，正坐在监控室最后一排，看着这一切。下一集，她知道谁在循环。",
+      "caption": "真正的她\n坐在监控室最后一排",
+      "accent": "#FFB86B",
+      "emphasis": ["最后一排"]
+    }
+  ]
+}

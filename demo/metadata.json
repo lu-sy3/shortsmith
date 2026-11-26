@@ -1,0 +1,166 @@
+{
+  "generator": "ShortSmith 0.1.0",
+  "generated_at": "2026-11-26T17:53:58+0800",
+  "script": {
+    "schema_version": 1,
+    "title": "为什么你做的AI短剧没人看？",
+    "topic": "AI短剧没人看",
+    "language": "zh-CN",
+    "format": "explainer",
+    "hook": "你花8小时做的AI短剧，观众只看了1.7秒。不是画面不够好，是第一句话就错了。",
+    "cta": "把你现在的开头发在评论区，我帮你改成三秒钩子。",
+    "hashtags": [
+      "#AI短剧",
+      "#短视频运营",
+      "#内容创作",
+      "#完播率"
+    ],
+    "scenes": [
+      {
+        "id": "s1",
+        "text": "你花8小时做的AI短剧，观众只看了1.7秒。不是画面不够好，是第一句话就错了。",
+        "label": "HOOK",
+        "caption": "8小时做的AI短剧\n观众只看了1.7秒",
+        "duration": 6.2,
+        "accent": "#FFD166",
+        "emphasis": [
+          "1.7秒",
+          "第一句话"
+        ]
+      },
+      {
+        "id": "s2",
+        "text": "先别急着换模型。观众划走，不是不感兴趣，是前三秒没给他一个继续看的理由。",
+        "label": "PROBLEM",
+        "caption": "划走不是因为不感兴趣\n是前三秒没给理由",
+        "duration": 6.2,
+        "accent": "#7CC6FE",
+        "emphasis": [
+          "前三秒"
+        ]
+      },
+      {
+        "id": "s3",
+        "text": "AI短剧最贵的不是生成，是让观众相信，下一秒会发生什么。",
+        "label": "INSIGHT",
+        "caption": "最贵的不是生成\n是让观众等下一秒",
+        "duration": 5.6,
+        "accent": "#C9A7FF",
+        "emphasis": [
+          "下一秒"
+        ]
+      },
+      {
+        "id": "s4",
+        "text": "把开头改成三件事：一个具体结果，一个反常识，再加一个代价。",
+        "label": "METHOD",
+        "caption": "具体结果 + 反常识 + 代价",
+        "duration": 5.8,
+        "accent": "#7BD389",
+        "emphasis": [
+          "具体结果",
+          "反常识",
+          "代价"
+        ]
+      },
+      {
+        "id": "s5",
+        "text": "比如这句：我用AI做了一部短剧，成本38块，播放却卡在500。",
+        "label": "EXAMPLE",
+        "caption": "成本38块\n播放却卡在500",
+        "duration": 5.8,
+        "accent": "#FFB86B",
+        "emphasis": [
+          "38块",
+          "500"
+        ]
+      },
+      {
+        "id": "s6",
+        "text": "同样的画面，只换开头，完播率可能差出一截。先测三版，再决定要不要放量。",
+        "label": "PROOF",
+        "caption": "只换开头\n完播率可能差一截",
+        "duration": 6.2,
+        "accent": "#FF8FA3",
+        "emphasis": [
+          "只换开头"
+        ]
+      },
+      {
+        "id": "s7",
+        "text": "把你现在的开头发在评论区，我帮你改成三秒钩子。",
+        "label": "CTA",
+        "caption": "开头发评论区\n我帮你改成三秒钩子",
+        "duration": 5.4,
+        "accent": "#FFD166",
+        "emphasis": [
+          "三秒钩子"
+        ]
+      }
+    ]
+  },
+  "duration_seconds": 61.8,
+  "resolution": "1080x1920",
+  "fps": 30,
+  "providers": [
+    "windows-sapi"
+  ],
+  "hook_score": {
+    "total": 90,
+    "hook": {
+      "total": 83,
+      "dimensions": {
+        "curiosity": 96,
+        "specificity": 84,
+        "stakes": 37,
+        "clarity": 100,
+        "honesty": 100,
+        "length": 100
+      },
+      "suggestions": [
+        "Name the cost of ignoring the idea: lost views, wasted hours, or missed revenue.",
+        "Open a curiosity gap: contrast the common belief with what actually happens."
+      ],
+      "flags": []
+    },
+    "pacing": 100,
+    "caption_clarity": 100,
+    "suggestions": [],
+    "note": "Editorial heuristic only; validate with real retention data."
+  },
+  "assets": {
+    "video": "shortsmith-demo.mp4",
+    "thumbnail": "thumbnail.jpg",
+    "captions_srt": "captions.srt",
+    "captions_ass": "captions.ass"
+  },
+  "platform_copy": {
+    "youtube_shorts": {
+      "title": "为什么你做的AI短剧没人看？",
+      "description": "你花8小时做的AI短剧，观众只看了1.7秒。不是画面不够好，是第一句话就错了。\n\n把你现在的开头发在评论区，我帮你改成三秒钩子。\n\n#AI短剧 #短视频运营 #内容创作 #完播率",
+      "hashtags": [
+        "#AI短剧",
+        "#短视频运营",
+        "#内容创作"
+      ]
+    },
+    "tiktok": {
+      "caption": "为什么你做的AI短剧没人看？\n#AI短剧 #短视频运营 #内容创作 #完播率",
+      "hashtags": [
+        "#AI短剧",
+        "#短视频运营",
+        "#内容创作",
+        "#完播率"
+      ]
+    },
+    "douyin": {
+      "caption": "为什么你做的AI短剧没人看？ #AI短剧 #短视频运营 #内容创作 #完播率",
+      "hashtags": [
+        "#AI短剧",
+        "#短视频运营",
+        "#内容创作",
+        "#完播率"
+      ]
+    }
+  }
+}
