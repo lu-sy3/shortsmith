@@ -1,0 +1,7 @@
+* text=auto
+*.mp4 binary
+*.jpg binary
+*.jpeg binary
+*.png binary
+*.ttf binary
+*.ttc binary

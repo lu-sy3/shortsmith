@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+.venv*/
+venv/
+
+# Test / render artifacts
+.pytest_cache/
+.ruff_cache/
+out/
+.shortsmith-work/
+*.norm.wav
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local secrets and customer work
+.env
+projects/*.local.json
