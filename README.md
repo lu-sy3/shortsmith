@@ -41,7 +41,7 @@ ShortSmith 的选择：
 ### Windows
 
 ```powershell
-git clone https://github.com/<your-name>/shortsmith.git
+git clone https://github.com/lu-sy3/shortsmith.git
 cd shortsmith
 python -m venv .venv
 .\.venv\Scripts\Activate.ps1
@@ -53,7 +53,7 @@ shortsmith demo --out out\demo --quality draft
 ### macOS / Linux
 
 ```bash
-git clone https://github.com/<your-name>/shortsmith.git
+git clone https://github.com/lu-sy3/shortsmith.git
 cd shortsmith
 python3 -m venv .venv
 source .venv/bin/activate

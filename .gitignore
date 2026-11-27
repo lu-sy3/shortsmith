@@ -9,6 +9,9 @@ dist/
 .venv*/
 venv/
 
+# Local portable tooling (Git/gh used for publishing only)
+tools/
+
 # Test / render artifacts
 .pytest_cache/
 .ruff_cache/
