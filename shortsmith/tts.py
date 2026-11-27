@@ -182,6 +182,61 @@ def synthesize_espeak(text: str, out_wav: Path, voice: str = "auto", rate: int =
         raise TTSError(f"espeak failed: {result.stderr.strip()}")
 
 
+def synthesize_edge(text: str, out_wav: Path, voice: str = "auto", rate: int = 0) -> None:
+    """Microsoft Edge neural TTS (free, online). Produces far better Chinese
+    voices than SAPI. Requires the optional dependency ``edge-tts``."""
+    try:
+        import edge_tts
+    except ImportError as exc:
+        raise TTSError("edge-tts not installed; run: pip install edge-tts") from exc
+
+    resolved = voice if voice and voice != "auto" else "zh-CN-XiaoxiaoNeural"
+    rate_pct = max(-50, min(100, rate * 10))
+    communicate = edge_tts.Communicate(text, resolved, rate=f"{rate_pct:+d}%")
+    tmp_mp3 = out_wav.with_name(out_wav.stem + ".mp3")
+    try:
+        import asyncio
+
+        asyncio.run(communicate.save(str(tmp_mp3)))
+    except Exception as exc:
+        raise TTSError(f"edge-tts failed: {exc}") from exc
+    if not tmp_mp3.exists() or tmp_mp3.stat().st_size < 128:
+        raise TTSError("edge-tts produced no audio")
+    ffmpeg = ensure_ffmpeg()
+    _run(
+        [
+            ffmpeg,
+            "-y",
+            "-i",
+            str(tmp_mp3),
+            "-ar",
+            str(SAMPLE_RATE),
+            "-ac",
+            "1",
+            "-c:a",
+            "pcm_s16le",
+            str(out_wav),
+        ]
+    )
+    # keep tmp_mp3 as intermediate artifact; deleting files is not allowed here
+
+
+def edge_voices() -> list[dict[str, str]]:
+    """Return a small curated list of edge-tts voices (no network call)."""
+    return [
+        {"name": "zh-CN-XiaoxiaoNeural", "culture": "zh-CN", "gender": "Female"},
+        {"name": "zh-CN-YunxiNeural", "culture": "zh-CN", "gender": "Male"},
+        {"name": "zh-CN-YunjianNeural", "culture": "zh-CN", "gender": "Male"},
+    ]
+
+def _edge_available() -> bool:
+    try:
+        import edge_tts  # noqa: F401
+
+        return True
+    except ImportError:
+        return False
+
 def ensure_ffmpeg() -> str:
     env = os.environ.get("SHORTSMITH_FFMPEG")
     if env and Path(env).exists():
@@ -254,7 +309,19 @@ def synthesize(
 ) -> TTSClip:
     out_wav = out_wav.resolve()
     provider = provider.lower()
-    if provider in ("auto", "windows", "sapi") and os.name == "nt":
+    if provider == "edge":
+        synthesize_edge(text, out_wav, voice, rate)
+        actual_provider = "edge-tts"
+    elif (
+        provider == "auto"
+        and os.name == "nt"
+        and not probe_voices()
+        and _edge_available()
+    ):
+        # No SAPI voices installed and edge-tts importable: prefer neural voice.
+        synthesize_edge(text, out_wav, voice, rate)
+        actual_provider = "edge-tts"
+    elif provider in ("auto", "windows", "sapi") and os.name == "nt":
         synthesize_windows(text, out_wav, voice, rate)
         actual_provider = "windows-sapi"
     elif provider in ("auto", "macos", "say") and sys.platform == "darwin":

@@ -153,7 +153,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_render.add_argument("script")
     p_render.add_argument("--out", help="output directory (default: out/<script-name>)")
     p_render.add_argument("--quality", choices=("draft", "final"), default="draft")
-    p_render.add_argument("--tts", default="auto", help="auto, none, windows, macos, espeak")
+    p_render.add_argument("--tts", default="auto", help="auto, none, windows, edge, macos, espeak")
     p_render.add_argument("--voice", default="auto", help="voice name or 'auto'")
     p_render.add_argument("--rate", type=int, default=0, help="TTS rate, -10..10")
     p_render.add_argument("--seed", type=int, default=7, help="deterministic visual seed")
