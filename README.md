@@ -1,5 +1,9 @@
 # ShortSmith
 
+[![CI](https://github.com/lu-sy3/shortsmith/actions/workflows/ci.yml/badge.svg)](https://github.com/lu-sy3/shortsmith/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/lu-sy3/shortsmith)](https://github.com/lu-sy3/shortsmith/releases)
+[![GitHub](https://img.shields.io/badge/GitHub-lu--sy3%2Fshortsmith-181717?logo=github)](https://github.com/lu-sy3/shortsmith)
+
 **离线优先的竖屏短视频工厂：一条命令，把脚本变成 9:16 成片、字幕、封面和发布素材。**
 
 不需要 API Key，不需要云端剪辑，不依赖素材库。Windows 自带中文语音，FFmpeg 由 `imageio-ffmpeg` 自动提供。
